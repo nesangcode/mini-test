@@ -1,0 +1,12 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables / secrets — never commit the API key
+.env
+.env.*
+
+# OS junk
+.DS_Store
+Thumbs.db
