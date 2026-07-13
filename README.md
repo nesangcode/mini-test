@@ -18,7 +18,8 @@ No third-party packages or `pip install` are required.
 | `task2_weather.py`      | Prints one forecast temperature per day for five Jakarta calendar dates using the OpenWeatherMap API. |
 | `test_task1_numbers.py` | Tests Task 1 logic and its complete output.                                                           |
 | `test_task2_weather.py` | Tests Task 2 logic, validation, error handling, and HTTP behavior.                                    |
-
+| `ss_task1_numbers.png` | Screenshot of Task 1 run output |
+| `ss_task2_weather.png` | Screenshot of Task 2 run output |
 ---
 
 ## Task 1 — Foo / Bar / FooBar
